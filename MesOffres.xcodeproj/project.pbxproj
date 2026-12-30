@@ -1,0 +1,358 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3D0CB3A3ED71EB3C00C25318 /* Chargement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F11068EC533DFA1D27A33DF /* Chargement.swift */; };
+		5DE1710AF1D989EA12063C21 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2D942838905DDC72D9BFEA4C /* Assets.xcassets */; };
+		95F8EF21027D5EF8642964EA /* Serveur.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35DBEC550BBCE0BA0E0DF4D1 /* Serveur.swift */; };
+		9820D14EF3DF6050FF5C3CFB /* logiciel in Resources */ = {isa = PBXBuildFile; fileRef = 53B6DA94CCAF7A1C0575423C /* logiciel */; };
+		AB3141E50B5EF2BEF5C5F28A /* PageWeb.swift in Sources */ = {isa = PBXBuildFile; fileRef = E66AEC5BB46BED7F9D3C44EE /* PageWeb.swift */; };
+		E0BE9D6ADCBB3DCA0C07FE81 /* MesOffresApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4A9F3ABFA05FCF23B6AF2BE /* MesOffresApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2D942838905DDC72D9BFEA4C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		35DBEC550BBCE0BA0E0DF4D1 /* Serveur.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Serveur.swift; sourceTree = "<group>"; };
+		53B6DA94CCAF7A1C0575423C /* logiciel */ = {isa = PBXFileReference; lastKnownFileType = folder; path = logiciel; sourceTree = SOURCE_ROOT; };
+		5687E6CE62F6EEAD16863BBF /* MesOffres.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MesOffres.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F11068EC533DFA1D27A33DF /* Chargement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Chargement.swift; sourceTree = "<group>"; };
+		A4A9F3ABFA05FCF23B6AF2BE /* MesOffresApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MesOffresApp.swift; sourceTree = "<group>"; };
+		E66AEC5BB46BED7F9D3C44EE /* PageWeb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageWeb.swift; sourceTree = "<group>"; };
+		EC590426FE3390825B92A405 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4F83AA2745E90D2F64BE2663 = {
+			isa = PBXGroup;
+			children = (
+				53B6DA94CCAF7A1C0575423C /* logiciel */,
+				C3ECE14009A8022B0C1BA97B /* MesOffres */,
+				FE91B65C87F7D699E0BD4546 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C3ECE14009A8022B0C1BA97B /* MesOffres */ = {
+			isa = PBXGroup;
+			children = (
+				2D942838905DDC72D9BFEA4C /* Assets.xcassets */,
+				6F11068EC533DFA1D27A33DF /* Chargement.swift */,
+				EC590426FE3390825B92A405 /* Info.plist */,
+				A4A9F3ABFA05FCF23B6AF2BE /* MesOffresApp.swift */,
+				E66AEC5BB46BED7F9D3C44EE /* PageWeb.swift */,
+				35DBEC550BBCE0BA0E0DF4D1 /* Serveur.swift */,
+			);
+			path = MesOffres;
+			sourceTree = "<group>";
+		};
+		FE91B65C87F7D699E0BD4546 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5687E6CE62F6EEAD16863BBF /* MesOffres.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5CFE8086558837744033E481 /* MesOffres */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B317BBE24090D6835071A5C8 /* Build configuration list for PBXNativeTarget "MesOffres" */;
+			buildPhases = (
+				C6D66F3DE10DD783DA63AEB4 /* Sources */,
+				0ED65CA3F68E9EE9BA788082 /* Resources */,
+				428175DC0959841466CC0463 /* Embarquer le moteur Python */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MesOffres;
+			packageProductDependencies = (
+			);
+			productName = MesOffres;
+			productReference = 5687E6CE62F6EEAD16863BBF /* MesOffres.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A4052B232980573EC3794AD7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5CFE8086558837744033E481 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = ACF83896D323E8D8FCA1BC4D /* Build configuration list for PBXProject "MesOffres" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4F83AA2745E90D2F64BE2663;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE91B65C87F7D699E0BD4546 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5CFE8086558837744033E481 /* MesOffres */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0ED65CA3F68E9EE9BA788082 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5DE1710AF1D989EA12063C21 /* Assets.xcassets in Resources */,
+				9820D14EF3DF6050FF5C3CFB /* logiciel in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		428175DC0959841466CC0463 /* Embarquer le moteur Python */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Embarquer le moteur Python";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ ! -x \"$SRCROOT/moteur/python/bin/python3.14\" ]; then\n  echo \"error: moteur absent. Lance d'abord outils/preparer-moteur.sh\"; exit 1\nfi\nrsync -a \"$SRCROOT/moteur\" \"${TARGET_BUILD_DIR:?}/${UNLOCALIZED_RESOURCES_FOLDER_PATH:?}/\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C6D66F3DE10DD783DA63AEB4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D0CB3A3ED71EB3C00C25318 /* Chargement.swift in Sources */,
+				E0BE9D6ADCBB3DCA0C07FE81 /* MesOffresApp.swift in Sources */,
+				AB3141E50B5EF2BEF5C5F28A /* PageWeb.swift in Sources */,
+				95F8EF21027D5EF8642964EA /* Serveur.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5228752889EC40B0C1A40260 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MesOffres/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.mesoffres.mac;
+				PRODUCT_NAME = "Mes Offres";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		AB0F44BCC08A86B46B7E8384 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				OTHER_SWIFT_FLAGS = "$(inherited) -file-prefix-map $(SRCROOT)=. -no-serialize-debugging-options";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = all;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		AB93F3523A41595FBF32FAC4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_SWIFT_FLAGS = "$(inherited) -file-prefix-map $(SRCROOT)=. -no-serialize-debugging-options";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		CA52B4FC1A7555E2A86116F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MesOffres/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.mesoffres.mac;
+				PRODUCT_NAME = "Mes Offres";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ACF83896D323E8D8FCA1BC4D /* Build configuration list for PBXProject "MesOffres" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB93F3523A41595FBF32FAC4 /* Debug */,
+				AB0F44BCC08A86B46B7E8384 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B317BBE24090D6835071A5C8 /* Build configuration list for PBXNativeTarget "MesOffres" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA52B4FC1A7555E2A86116F7 /* Debug */,
+				5228752889EC40B0C1A40260 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A4052B232980573EC3794AD7 /* Project object */;
+}

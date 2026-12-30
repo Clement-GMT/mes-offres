@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#e8622a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f3f9"
+textColor = "#232136"
+font = "'Avenir Next', Avenir, system-ui, sans-serif"
+baseRadius = "0.9rem"
+buttonRadius = "full"
+borderColor = "#e4dfec"
+showWidgetBorder = false
+
+[client]
+toolbarMode = "minimal"

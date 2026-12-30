@@ -1,0 +1,56 @@
+name: MesOffres
+options:
+  bundleIdPrefix: app.mesoffres
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ARCHS: arm64
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    # Pas de chemins de la machine de construction dans l'exécutable
+    OTHER_SWIFT_FLAGS: $(inherited) -file-prefix-map $(SRCROOT)=. -no-serialize-debugging-options
+  configs:
+    Release:
+      DEPLOYMENT_POSTPROCESSING: YES
+      STRIP_INSTALLED_PRODUCT: YES
+      STRIP_STYLE: all
+      COPY_PHASE_STRIP: NO
+targets:
+  MesOffres:
+    type: application
+    platform: macOS
+    sources:
+      - MesOffres
+      - path: logiciel
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_NAME: Mes Offres
+        PRODUCT_BUNDLE_IDENTIFIER: app.mesoffres.mac
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: MesOffres/Info.plist
+      properties:
+        CFBundleDisplayName: Mes Offres
+        CFBundleDevelopmentRegion: fr
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.productivity
+        LSMinimumSystemVersion: $(MACOSX_DEPLOYMENT_TARGET)
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    postBuildScripts:
+      - name: Embarquer le moteur Python
+        basedOnDependencyAnalysis: false
+        script: |
+          if [ ! -x "$SRCROOT/moteur/python/bin/python3.14" ]; then
+            echo "error: moteur absent. Lance d'abord outils/preparer-moteur.sh"; exit 1
+          fi
+          rsync -a "$SRCROOT/moteur" "${TARGET_BUILD_DIR:?}/${UNLOCALIZED_RESOURCES_FOLDER_PATH:?}/"

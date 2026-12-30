@@ -1,0 +1,17 @@
+# Tout ce qui est généré
+/moteur/
+/build/
+/dist/
+xcuserdata/
+__pycache__/
+.DS_Store
+
+# Données personnelles : jamais dans le dépôt
+.env
+offres.json
+sites.json
+statuts.json
+suivi.json
+filtres.json
+reprises_collecte.json
+*.log
